@@ -1,0 +1,590 @@
+{
+  "git_initial": "1b63a62 Configuration initiale de la calculatrice",
+  "c5": [
+    {
+      "url": "http://localhost:9999/calcul-service/default",
+      "status": "200",
+      "body": "{\"name\":\"calcul-service\",\"profiles\":[\"default\"],\"label\":null,\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"source\":{\"calcul.max-operande\":\"1000\",\"calcul.message\":\"Configuration par defaut (profil default)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "01-c5-1-config-calcul-service-default.png"
+    },
+    {
+      "url": "http://localhost:9999/calcul-service/dev",
+      "status": "200",
+      "body": "{\"name\":\"calcul-service\",\"profiles\":[\"dev\"],\"label\":null,\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service-dev.properties\",\"source\":{\"calcul.max-operande\":\"100\",\"calcul.message\":\"Profil dev : operandes limites a 100\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"source\":{\"calcul.max-operande\":\"1000\",\"calcul.message\":\"Configuration par defaut (profil default)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "02-c5-2-config-calcul-service-dev.png"
+    },
+    {
+      "url": "http://localhost:9999/calcul-service/prod",
+      "status": "200",
+      "body": "{\"name\":\"calcul-service\",\"profiles\":[\"prod\"],\"label\":null,\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service-prod.properties\",\"source\":{\"calcul.max-operande\":\"1000000\",\"calcul.message\":\"Profil prod : operandes limites a 1 000 000\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"source\":{\"calcul.max-operande\":\"1000\",\"calcul.message\":\"Configuration par defaut (profil default)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "03-c5-3-config-calcul-service-prod.png"
+    },
+    {
+      "url": "http://localhost:9999/historique-service/dev",
+      "status": "200",
+      "body": "{\"name\":\"historique-service\",\"profiles\":[\"dev\"],\"label\":null,\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/historique-service-dev.properties\",\"source\":{\"historique.max-operations\":\"3\",\"historique.message\":\"Profil dev : 3 operations au maximum\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/historique-service.properties\",\"source\":{\"historique.max-operations\":\"50\",\"historique.message\":\"Configuration par defaut (profil default)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "04-c5-4-config-historique-service-dev.png"
+    },
+    {
+      "url": "http://localhost:9999/application/default",
+      "status": "200",
+      "body": "{\"name\":\"application\",\"profiles\":[\"default\"],\"label\":null,\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "05-c5-5-config-application-default.png"
+    },
+    {
+      "url": "http://localhost:9999/inconnu-service/default",
+      "status": "200",
+      "body": "{\"name\":\"inconnu-service\",\"profiles\":[\"default\"],\"label\":null,\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "06-c5-6-config-inconnu-service-default.png"
+    },
+    {
+      "url": "http://localhost:9999/calcul-service-dev.properties",
+      "status": "200",
+      "body": "eureka.instance.instance-id: ${spring.application.name}:${server.port}\neureka.instance.prefer-ip-address: true\neureka.instance.lease-renewal-interval-in-seconds: 5\neureka.instance.lease-expiration-duration-in-seconds: 10\neureka.client.registry-fetch-interval-seconds: 5\nspring.cloud.loadbalancer.cache.ttl: 5s\nserver.forward-headers-strategy: framework\ncalculatrice.equipe: Equipe Calculatrice - FSS\ncalcul.max-operande: 100\ncalcul.message: Profil dev : operandes limites a 100",
+      "capture": "07-c5-7-config-calcul-service-dev-properties.png"
+    },
+    {
+      "url": "http://localhost:9999/calcul-service/default/main",
+      "status": "200",
+      "body": "{\"name\":\"calcul-service\",\"profiles\":[\"default\"],\"label\":\"main\",\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"source\":{\"calcul.max-operande\":\"1000\",\"calcul.message\":\"Configuration par defaut (profil default)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "08-c5-8-config-calcul-service-default-main.png"
+    }
+  ],
+  "d4_console": [
+    "INFO Fetching config from server at : http://localhost:9999",
+    "INFO Located environment: name=calcul-service, profiles=[default], label=null, version=1b63a624aff50277a799bf69e16a43314d392d7a, state=",
+    "INFO Tomcat started on port 8081 (http) with context path '/'",
+    "INFO DiscoveryClient_CALCUL-SERVICE/calcul-service:8081 - registration status: 204"
+  ],
+  "d4": [
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/config",
+      "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"default\",\n  \"maxOperande\": 1000,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+      "headers": "connection: keep-alive \n content-length: 169 \n content-type: application/json \n date: Tue,08 Dec 2026 13:26:40 GMT \n keep-alive: timeout=60",
+      "capture": "09-d4-1-config-8081.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/somme?a=2&b=3",
+      "body": "5",
+      "headers": "connection: keep-alive \n content-length: 1 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:26:42 GMT \n keep-alive: timeout=60",
+      "capture": "10-d4-2-somme-2-3.png"
+    },
+    {
+      "status": "400",
+      "url": "http://localhost:8081/calcul/somme?a=5000&b=1",
+      "body": "Erreur : operande hors limite (max 1000)",
+      "headers": "connection: close \n content-length: 40 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:26:44 GMT",
+      "capture": "11-d4-3-somme-5000-1.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/produit?a=1000&b=1000",
+      "body": "1000000",
+      "headers": "connection: keep-alive \n content-length: 7 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:26:46 GMT \n keep-alive: timeout=60",
+      "capture": "12-d4-4-produit-1000-1000.png"
+    },
+    {
+      "url": "http://localhost:8081/actuator/env/calcul.max-operande",
+      "status": "200",
+      "body": "{\"activeProfiles\":[],\"defaultProfiles\":[\"default\"],\"property\":{\"source\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"value\":\"1000\"},\"propertySources\":[{\"name\":\"server.ports\"},{\"name\":\"servletConfigInitParams\"},{\"name\":\"servletContextInitParams\"},{\"name\":\"systemProperties\"},{\"name\":\"systemEnvironment\"},{\"name\":\"random\"},{\"name\":\"cachedrandom\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"property\":{\"origin\":\"Config Server file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties:3:21\",\"value\":\"1000\"}},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\"},{\"name\":\"configClient\"},{\"name\":\"Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'\"},{\"name\":\"springCloudClientHostInfo\"},{\"name\":\"applicationInfo\"},{\"name\":\"Management Server\"}]}",
+      "capture": "13-d4-5-env-calcul-max-operande.png"
+    },
+    {
+      "url": "http://localhost:8081/actuator/env/eureka.instance.prefer-ip-address",
+      "status": "200",
+      "body": "{\"activeProfiles\":[],\"defaultProfiles\":[\"default\"],\"property\":{\"source\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"value\":\"true\"},\"propertySources\":[{\"name\":\"server.ports\"},{\"name\":\"servletConfigInitParams\"},{\"name\":\"servletContextInitParams\"},{\"name\":\"systemProperties\"},{\"name\":\"systemEnvironment\"},{\"name\":\"random\"},{\"name\":\"cachedrandom\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"property\":{\"origin\":\"Config Server file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties:7:35\",\"value\":\"true\"}},{\"name\":\"configClient\"},{\"name\":\"Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'\"},{\"name\":\"springCloudClientHostInfo\"},{\"name\":\"applicationInfo\"},{\"name\":\"Management Server\"}]}",
+      "capture": "14-d4-6-env-eureka-prefer-ip.png"
+    }
+  ],
+  "d4_traces": [
+    "[calcul-service:8081] somme 2+3",
+    "[calcul-service:8081] produit 1000*1000"
+  ],
+  "d4_8083": {
+    "status": "200",
+    "url": "http://localhost:8083/calcul/config",
+    "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"default\",\n  \"maxOperande\": 1000,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+    "headers": "connection: keep-alive \n content-length: 169 \n content-type: application/json \n date: Tue,08 Dec 2026 13:27:00 GMT \n keep-alive: timeout=60",
+    "capture": "15-d4-config-8083.png"
+  },
+  "d1_q": {
+    "server.port": {
+      "url": "http://localhost:8081/actuator/env/server.port",
+      "status": "200",
+      "body": "{\"activeProfiles\":[],\"defaultProfiles\":[\"default\"],\"property\":{\"source\":\"Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'\",\"value\":\"8081\"},\"propertySources\":[{\"name\":\"server.ports\"},{\"name\":\"servletConfigInitParams\"},{\"name\":\"servletContextInitParams\"},{\"name\":\"systemProperties\"},{\"name\":\"systemEnvironment\"},{\"name\":\"random\"},{\"name\":\"cachedrandom\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\"},{\"name\":\"configClient\"},{\"name\":\"Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'\",\"property\":{\"origin\":\"class path resource [application.properties] from calcul-service-0.0.1-SNAPSHOT.jar - 2:13\",\"value\":\"8081\"}},{\"name\":\"springCloudClientHostInfo\"},{\"name\":\"applicationInfo\"},{\"name\":\"Management Server\"}]}",
+      "capture": "16-d1-env-server.port.png"
+    },
+    "spring.application.name": {
+      "url": "http://localhost:8081/actuator/env/spring.application.name",
+      "status": "200",
+      "body": "{\"activeProfiles\":[],\"defaultProfiles\":[\"default\"],\"property\":{\"source\":\"Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'\",\"value\":\"calcul-service\"},\"propertySources\":[{\"name\":\"server.ports\"},{\"name\":\"servletConfigInitParams\"},{\"name\":\"servletContextInitParams\"},{\"name\":\"systemProperties\"},{\"name\":\"systemEnvironment\"},{\"name\":\"random\"},{\"name\":\"cachedrandom\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\"},{\"name\":\"configClient\"},{\"name\":\"Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'\",\"property\":{\"origin\":\"class path resource [application.properties] from calcul-service-0.0.1-SNAPSHOT.jar - 1:25\",\"value\":\"calcul-service\"}},{\"name\":\"springCloudClientHostInfo\"},{\"name\":\"applicationInfo\"},{\"name\":\"Management Server\"}]}",
+      "capture": "17-d1-env-spring.application.name.png"
+    }
+  },
+  "d2_optional": [
+    "INFO Fetching config from server at : http://localhost:9999",
+    "INFO Exception on Url - http://localhost:9999:org.springframework.web.client.ResourceAccessException: I/O error on GET request for \"http://localhost:9999/calcul-service/default\": Connection refused: getsockopt. Will be trying the next url if available",
+    "WARN Could not locate PropertySource ([ConfigServerConfigDataResource@5c92166b uris = array<String>['http://localhost:9999'], optional = true, profiles = 'default']): I/O error on GET request for \"http://localhost:9999/calcul-service/default\": Connection refused: getsockopt",
+    "INFO Fetching config from server at : http://localhost:9999",
+    "INFO Exception on Url - http://localhost:9999:org.springframework.web.client.ResourceAccessException: I/O error on GET request for \"http://localhost:9999/calcul-service/default\": Connection refused: getsockopt. Will be trying the next url if available",
+    "WARN Could not locate PropertySource ([ConfigServerConfigDataResource@aa004a0 uris = array<String>['http://localhost:9999'], optional = true, profiles = 'default']): I/O error on GET request for \"http://localhost:9999/calcul-service/default\": Connection refused: getsockopt",
+    "INFO Fetching config from server at : http://localhost:9999",
+    "INFO Exception on Url - http://localhost:9999:org.springframework.web.client.ResourceAccessException: I/O error on GET request for \"http://localhost:9999/calcul-service/default\": Connection refused: getsockopt. Will be trying the next url if available"
+  ],
+  "d2_sans_optional": [
+    "14:27:31.532 [main] ERROR org.springframework.boot.SpringApplication -- Application run failed",
+    "org.springframework.cloud.config.client.ConfigClientFailFastException: Could not locate PropertySource and the resource is not optional, failing",
+    "Caused by: org.springframework.web.client.ResourceAccessException: I/O error on GET request for \"http://localhost:9999/application/default\": Connection refused: getsockopt",
+    "Caused by: java.net.ConnectException: Connection refused: getsockopt"
+  ],
+  "d5": [
+    {
+      "status": "200",
+      "url": "http://localhost:8082/operations/config",
+      "body": "{\n  \"service\": \"historique-service\",\n  \"port\": 8082,\n  \"profil\": \"default\",\n  \"maxOperations\": 50,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+      "headers": "connection: keep-alive \n content-length: 173 \n content-type: application/json \n date: Tue,08 Dec 2026 13:28:34 GMT \n keep-alive: timeout=60",
+      "capture": "18-d5-1-config.png"
+    },
+    {
+      "status": "201",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"id\": 1,\n  \"operateur\": \"somme\",\n  \"a\": 8,\n  \"b\": 2,\n  \"resultat\": 10\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:28:36 GMT \n keep-alive: timeout=60 \n location: http://localhost:8082/operations/1 \n transfer-encoding: chunked",
+      "capture": "19-d5-2-post-somme.png"
+    },
+    {
+      "status": "400",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"erreur\": \"Erreur : operande hors limite (max 1000)\"\n}",
+      "headers": "connection: close \n content-type: application/json \n date: Tue,08 Dec 2026 13:28:38 GMT \n transfer-encoding: chunked",
+      "capture": "20-d5-3-post-produit-5000.png"
+    },
+    {
+      "status": "400",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"erreur\": \"Erreur : division par 0 impossible\"\n}",
+      "headers": "connection: close \n content-type: application/json \n date: Tue,08 Dec 2026 13:28:40 GMT \n transfer-encoding: chunked",
+      "capture": "21-d5-4-post-division-0.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8082/operations",
+      "body": "[\n  {\n    \"id\": 1,\n    \"operateur\": \"somme\",\n    \"a\": 8,\n    \"b\": 2,\n    \"resultat\": 10\n  }\n]",
+      "headers": "connection: keep-alive \n content-length: 58 \n content-type: application/json \n date: Tue,08 Dec 2026 13:28:42 GMT \n keep-alive: timeout=60",
+      "capture": "22-d5-5-get-operations.png"
+    }
+  ],
+  "d6_dashboard": "23-d6-eureka-quatre-services.png",
+  "d6": [
+    {
+      "status": "200",
+      "bodies": [
+        "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"default\",\n  \"maxOperande\": 1000,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+        "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"default\",\n  \"maxOperande\": 1000,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+        "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"default\",\n  \"maxOperande\": 1000,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+        "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"default\",\n  \"maxOperande\": 1000,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}"
+      ],
+      "capture": "24-d6-1-gateway-calcul-config-x4.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8888/historique-service/operations/config",
+      "body": "{\n  \"service\": \"historique-service\",\n  \"port\": 8082,\n  \"profil\": \"default\",\n  \"maxOperations\": 50,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+      "headers": "content-length: 173 \n content-type: application/json \n date: Tue,08 Dec 2026 13:29:18 GMT",
+      "capture": "25-d6-2-gateway-historique-config.png"
+    },
+    {
+      "url": "http://localhost:8888/config-service/calcul-service/default",
+      "status": "200",
+      "body": "{\"name\":\"calcul-service\",\"profiles\":[\"default\"],\"label\":null,\"version\":\"1b63a624aff50277a799bf69e16a43314d392d7a\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"source\":{\"calcul.max-operande\":\"1000\",\"calcul.message\":\"Configuration par defaut (profil default)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "26-d6-3-gateway-config-service.png"
+    },
+    {
+      "url": "http://localhost:8888/actuator/gateway/routes",
+      "status": "200",
+      "body": "[{\"predicate\":\"(RouteDefinitionRouteLocator$$Lambda$1505/0x0000015c51792598 && Paths: [/calcul-service/**], match trailing slash: true)\",\"metadata\":{\"management.port\":\"8081\"},\"route_id\":\"ReactiveCompositeDiscoveryClient_CALCUL-SERVICE\",\"filters\":[\"[[RewritePath /calcul-service/?(?<remaining>.*) = '/${remaining}'], order = 1]\"],\"uri\":\"lb://CALCUL-SERVICE\",\"order\":0},{\"predicate\":\"(RouteDefinitionRouteLocator$$Lambda$1505/0x0000015c51792598 && Paths: [/gateway-service/**], match trailing slash: true)\",\"metadata\":{\"management.port\":\"8888\"},\"route_id\":\"ReactiveCompositeDiscoveryClient_GATEWAY-SERVICE\",\"filters\":[\"[[RewritePath /gateway-service/?(?<remaining>.*) = '/${remaining}'], order = 1]\"],\"uri\":\"lb://GATEWAY-SERVICE\",\"order\":0},{\"predicate\":\"(RouteDefinitionRouteLocator$$Lambda$1505/0x0000015c51792598 && Paths: [/historique-service/**], match trailing slash: true)\",\"metadata\":{\"management.port\":\"8082\"},\"route_id\":\"ReactiveCompositeDiscoveryClient_HISTORIQUE-SERVICE\",\"filters\":[\"[[RewritePath /historique-service/?(?<remaining>.*) = '/${remaining}'], order = 1]\"],\"uri\":\"lb://HISTORIQUE-SERVICE\",\"order\":0},{\"predicate\":\"(RouteDefinitionRouteLocator$$Lambda$1505/0x0000015c51792598 && Paths: [/config-service/**], match trailing slash: true)\",\"metadata\":{\"management.port\":\"9999\"},\"route_id\":\"ReactiveCompositeDiscoveryClient_CONFIG-SERVICE\",\"filters\":[\"[[RewritePath /config-service/?(?<remaining>.*) = '/${remaining}'], order = 1]\"],\"uri\":\"lb://CONFIG-SERVICE\",\"order\":0}]",
+      "capture": "27-d6-4-gateway-routes.png"
+    }
+  ],
+  "git_e1": "fbbb049 Limite de calcul-service relevee a 2000\n1b63a62 Configuration initiale de la calculatrice",
+  "e1": [
+    {
+      "url": "http://localhost:9999/calcul-service/default",
+      "status": "200",
+      "body": "{\"name\":\"calcul-service\",\"profiles\":[\"default\"],\"label\":null,\"version\":\"fbbb04932b3909f6743e05ddfd244ba70a8deb21\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"source\":{\"calcul.max-operande\":\"2000\",\"calcul.message\":\"Limite relevee a 2000 (modification E.1)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS\"}}]}",
+      "capture": "28-e1-1-config-server-2000.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/config",
+      "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"default\",\n  \"maxOperande\": 1000,\n  \"message\": \"Configuration par defaut (profil default)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+      "headers": "connection: keep-alive \n content-length: 169 \n content-type: application/json \n date: Tue,08 Dec 2026 13:29:24 GMT \n keep-alive: timeout=60",
+      "capture": "29-e1-2-config-8081-avant-refresh.png"
+    },
+    {
+      "status": "400",
+      "url": "http://localhost:8081/calcul/somme?a=1500&b=1",
+      "body": "Erreur : operande hors limite (max 1000)",
+      "headers": "connection: close \n content-length: 40 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:29:26 GMT",
+      "capture": "30-e1-3-somme-1500-avant-refresh.png"
+    }
+  ],
+  "e2": [
+    {
+      "status": "200",
+      "url": "http://localhost:8081/actuator/refresh",
+      "body": "[\n  \"config.client.version\",\n  \"calcul.message\",\n  \"calcul.max-operande\"\n]",
+      "headers": "connection: keep-alive \n content-length: 64 \n content-type: application/vnd.spring-boot.actuator.v3+json \n date: Tue,08 Dec 2026 13:29:32 GMT \n keep-alive: timeout=60",
+      "capture": "31-e2-refresh-8081.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/config",
+      "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"default\",\n  \"maxOperande\": 2000,\n  \"message\": \"Limite relevee a 2000 (modification E.1)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+      "headers": "connection: keep-alive \n content-length: 168 \n content-type: application/json \n date: Tue,08 Dec 2026 13:29:34 GMT \n keep-alive: timeout=60",
+      "capture": "32-e2-config-8081-apres-refresh.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/somme?a=1500&b=1",
+      "body": "1501",
+      "headers": "connection: keep-alive \n content-length: 4 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:29:36 GMT \n keep-alive: timeout=60",
+      "capture": "33-e2-somme-1500-apres-refresh.png"
+    },
+    {
+      "status": "400",
+      "url": "http://localhost:8083/calcul/somme?a=1500&b=1",
+      "body": "Erreur : operande hors limite (max 1000)",
+      "headers": "connection: close \n content-length: 40 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:29:38 GMT",
+      "capture": "34-e2-somme-1500-instance-8083.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8083/actuator/refresh",
+      "body": "[\n  \"config.client.version\",\n  \"calcul.message\",\n  \"calcul.max-operande\"\n]",
+      "headers": "connection: keep-alive \n content-length: 64 \n content-type: application/vnd.spring-boot.actuator.v3+json \n date: Tue,08 Dec 2026 13:29:44 GMT \n keep-alive: timeout=60",
+      "capture": "35-e2-refresh-8083.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8083/calcul/somme?a=1500&b=1",
+      "body": "1501",
+      "headers": "connection: keep-alive \n content-length: 4 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:29:46 GMT \n keep-alive: timeout=60",
+      "capture": "36-e2-somme-1500-8083-apres.png"
+    }
+  ],
+  "e3_refresh": {
+    "status": "200",
+    "url": "http://localhost:8082/actuator/refresh",
+    "body": "[\n  \"config.client.version\",\n  \"historique.max-operations\",\n  \"historique.message\",\n  \"calculatrice.equipe\"\n]",
+    "headers": "connection: keep-alive \n content-length: 96 \n content-type: application/vnd.spring-boot.actuator.v3+json \n date: Tue,08 Dec 2026 13:29:52 GMT \n keep-alive: timeout=60",
+    "capture": "37-e3-refresh-8082.png"
+  },
+  "e3": [
+    {
+      "status": "200",
+      "url": "http://localhost:8082/operations/config",
+      "body": "{\n  \"service\": \"historique-service\",\n  \"port\": 8082,\n  \"profil\": \"default\",\n  \"maxOperations\": 2,\n  \"message\": \"Limite abaissee a 2 (modification E.3)\",\n  \"equipe\": \"Equipe Calculatrice - FSS\"\n}",
+      "headers": "connection: keep-alive \n content-length: 169 \n content-type: application/json \n date: Tue,08 Dec 2026 13:29:54 GMT \n keep-alive: timeout=60",
+      "capture": "38-e3-1-config.png"
+    },
+    {
+      "status": "201",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"id\": 2,\n  \"operateur\": \"somme\",\n  \"a\": 1,\n  \"b\": 1,\n  \"resultat\": 2\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:29:56 GMT \n keep-alive: timeout=60 \n location: http://localhost:8082/operations/2 \n transfer-encoding: chunked",
+      "capture": "39-e3-2-post-somme-1-1.png"
+    },
+    {
+      "status": "409",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"erreur\": \"Historique plein : 2 operations au maximum\"\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:29:58 GMT \n keep-alive: timeout=60 \n transfer-encoding: chunked",
+      "capture": "40-e3-3-post-somme-2-2-plein.png"
+    },
+    {
+      "status": "204",
+      "url": "http://localhost:8082/operations/1",
+      "body": "connection: keep-alive \n date: Tue,08 Dec 2026 13:30:00 GMT \n keep-alive: timeout=60",
+      "headers": "",
+      "capture": "41-e3-4-delete-1.png"
+    },
+    {
+      "status": "201",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"id\": 3,\n  \"operateur\": \"somme\",\n  \"a\": 2,\n  \"b\": 2,\n  \"resultat\": 4\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:30:02 GMT \n keep-alive: timeout=60 \n location: http://localhost:8082/operations/3 \n transfer-encoding: chunked",
+      "capture": "42-e3-5-post-somme-2-2.png"
+    }
+  ],
+  "e3_calcul": [
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/config",
+      "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"default\",\n  \"maxOperande\": 2000,\n  \"message\": \"Limite relevee a 2000 (modification E.1)\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "headers": "connection: keep-alive \n content-length: 187 \n content-type: application/json \n date: Tue,08 Dec 2026 13:30:10 GMT \n keep-alive: timeout=60",
+      "capture": "43-e3-config-8081-equipe.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8083/calcul/config",
+      "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"default\",\n  \"maxOperande\": 2000,\n  \"message\": \"Limite relevee a 2000 (modification E.1)\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "headers": "connection: keep-alive \n content-length: 187 \n content-type: application/json \n date: Tue,08 Dec 2026 13:30:16 GMT \n keep-alive: timeout=60",
+      "capture": "44-e3-config-8083-equipe.png"
+    }
+  ],
+  "qe3_status": "M calcul-service.properties",
+  "qe3_avant_commit": {
+    "server": {
+      "name": "calcul-service",
+      "profiles": [
+        "default"
+      ],
+      "label": null,
+      "version": "cbbd8b56f9f9f44b27314b22a1d919e84f0dd8e8",
+      "state": "",
+      "propertySources": [
+        {
+          "name": "file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties",
+          "source": {
+            "calcul.max-operande": "2000",
+            "calcul.message": "Modification non validee (question E.3)"
+          }
+        },
+        {
+          "name": "file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties",
+          "source": {
+            "eureka.instance.instance-id": "${spring.application.name}:${server.port}",
+            "eureka.instance.prefer-ip-address": "true",
+            "eureka.instance.lease-renewal-interval-in-seconds": "5",
+            "eureka.instance.lease-expiration-duration-in-seconds": "10",
+            "eureka.client.registry-fetch-interval-seconds": "5",
+            "spring.cloud.loadbalancer.cache.ttl": "5s",
+            "server.forward-headers-strategy": "framework",
+            "calculatrice.equipe": "Equipe Calculatrice - FSS (modification E.3)"
+          }
+        }
+      ]
+    },
+    "capture": "45-qe3-serveur-avant-commit.png"
+  },
+  "qe3_refresh_avant": [
+    200,
+    "[\"calcul.message\"]"
+  ],
+  "qe3_config_avant": [
+    200,
+    "{\"service\":\"calcul-service\",\"port\":8081,\"profil\":\"default\",\"maxOperande\":2000,\"message\":\"Modification non validee (question E.3)\",\"equipe\":\"Equipe Calculatrice - FSS (modification E.3)\"}"
+  ],
+  "qe3_apres_commit": {
+    "server": {
+      "name": "calcul-service",
+      "profiles": [
+        "default"
+      ],
+      "label": null,
+      "version": "96cebf6b858b91fed1e000c38857e7c6d8a638e8",
+      "state": "",
+      "propertySources": [
+        {
+          "name": "file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties",
+          "source": {
+            "calcul.max-operande": "2000",
+            "calcul.message": "Modification non validee (question E.3)"
+          }
+        },
+        {
+          "name": "file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties",
+          "source": {
+            "eureka.instance.instance-id": "${spring.application.name}:${server.port}",
+            "eureka.instance.prefer-ip-address": "true",
+            "eureka.instance.lease-renewal-interval-in-seconds": "5",
+            "eureka.instance.lease-expiration-duration-in-seconds": "10",
+            "eureka.client.registry-fetch-interval-seconds": "5",
+            "spring.cloud.loadbalancer.cache.ttl": "5s",
+            "server.forward-headers-strategy": "framework",
+            "calculatrice.equipe": "Equipe Calculatrice - FSS (modification E.3)"
+          }
+        }
+      ]
+    },
+    "capture": "46-qe3-serveur-apres-commit.png"
+  },
+  "qe3_refresh_apres": [
+    200,
+    "[\"config.client.version\"]"
+  ],
+  "qe3_config_apres": [
+    200,
+    "{\"service\":\"calcul-service\",\"port\":8081,\"profil\":\"default\",\"maxOperande\":2000,\"message\":\"Modification non validee (question E.3)\",\"equipe\":\"Equipe Calculatrice - FSS (modification E.3)\"}"
+  ],
+  "f1_console": [
+    "INFO The following 1 profile is active: \"dev\"",
+    "INFO Located environment: name=calcul-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+    "INFO Located environment: name=calcul-service, profiles=[dev], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state="
+  ],
+  "f1": [
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/config",
+      "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"dev\",\n  \"maxOperande\": 100,\n  \"message\": \"Profil dev : operandes limites a 100\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "headers": "connection: keep-alive \n content-length: 178 \n content-type: application/json \n date: Tue,08 Dec 2026 13:30:42 GMT \n keep-alive: timeout=60",
+      "capture": "47-f1-1-config-dev.png"
+    },
+    {
+      "status": "400",
+      "url": "http://localhost:8081/calcul/somme?a=150&b=1",
+      "body": "Erreur : operande hors limite (max 100)",
+      "headers": "connection: close \n content-length: 39 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:30:44 GMT",
+      "capture": "48-f1-2-somme-150-1.png"
+    },
+    {
+      "status": "200",
+      "url": "http://localhost:8081/calcul/somme?a=99&b=1",
+      "body": "100",
+      "headers": "connection: keep-alive \n content-length: 3 \n content-type: text/plain;charset=UTF-8 \n date: Tue,08 Dec 2026 13:30:46 GMT \n keep-alive: timeout=60",
+      "capture": "49-f1-3-somme-99-1.png"
+    },
+    {
+      "url": "http://localhost:8081/actuator/env/calcul.max-operande",
+      "status": "200",
+      "body": "{\"activeProfiles\":[\"dev\"],\"defaultProfiles\":[\"default\"],\"property\":{\"source\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service-dev.properties\",\"value\":\"100\"},\"propertySources\":[{\"name\":\"server.ports\"},{\"name\":\"commandLineArgs\"},{\"name\":\"servletConfigInitParams\"},{\"name\":\"servletContextInitParams\"},{\"name\":\"systemProperties\"},{\"name\":\"systemEnvironment\"},{\"name\":\"random\"},{\"name\":\"cachedrandom\"},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service-dev.properties\",\"property\":{\"origin\":\"Config Server file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service-dev.properties:2:21\",\"value\":\"100\"}},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties\",\"property\":{\"origin\":\"Config Server file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/calcul-service.properties:3:21\",\"value\":\"2000\"}},{\"name\":\"configserver:file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\"},{\"name\":\"configClient\"},{\"name\":\"Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'\"},{\"name\":\"springCloudClientHostInfo\"},{\"name\":\"applicationInfo\"},{\"name\":\"Management Server\"}]}",
+      "capture": "50-f1-4-env-max-operande-dev.png"
+    }
+  ],
+  "f2_console": [
+    "INFO The following 1 profile is active: \"prod\"",
+    "INFO Located environment: name=calcul-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+    "INFO Located environment: name=calcul-service, profiles=[prod], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state="
+  ],
+  "f2_8083": {
+    "status": "200",
+    "url": "http://localhost:8083/calcul/config",
+    "body": "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"prod\",\n  \"maxOperande\": 1000000,\n  \"message\": \"Profil prod : operandes limites a 1 000 000\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+    "headers": "connection: keep-alive \n content-length: 190 \n content-type: application/json \n date: Tue,08 Dec 2026 13:30:58 GMT \n keep-alive: timeout=60",
+    "capture": "51-f2-config-8083-prod.png"
+  },
+  "f2_config": {
+    "bodies": [
+      "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"prod\",\n  \"maxOperande\": 1000000,\n  \"message\": \"Profil prod : operandes limites a 1 000 000\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"dev\",\n  \"maxOperande\": 100,\n  \"message\": \"Profil dev : operandes limites a 100\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"prod\",\n  \"maxOperande\": 1000000,\n  \"message\": \"Profil prod : operandes limites a 1 000 000\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"dev\",\n  \"maxOperande\": 100,\n  \"message\": \"Profil dev : operandes limites a 100\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "{\n  \"service\": \"calcul-service\",\n  \"port\": 8083,\n  \"profil\": \"prod\",\n  \"maxOperande\": 1000000,\n  \"message\": \"Profil prod : operandes limites a 1 000 000\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "{\n  \"service\": \"calcul-service\",\n  \"port\": 8081,\n  \"profil\": \"dev\",\n  \"maxOperande\": 100,\n  \"message\": \"Profil dev : operandes limites a 100\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}"
+    ],
+    "statuses": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "captures": [
+      "52-f2-1-gateway-config-clic-1.png",
+      "53-f2-1-gateway-config-clic-2.png"
+    ]
+  },
+  "f2_somme": {
+    "bodies": [
+      "501",
+      "Erreur : operande hors limite (max 100)",
+      "501",
+      "Erreur : operande hors limite (max 100)",
+      "Erreur : operande hors limite (max 100)",
+      "501"
+    ],
+    "statuses": [
+      "200",
+      "400\nUndocumented",
+      "200",
+      "400\nUndocumented",
+      "400\nUndocumented",
+      "200"
+    ],
+    "capture": "54-f2-2-gateway-somme-500-x6.png"
+  },
+  "f3_console": [
+    "INFO The following 1 profile is active: \"dev\"",
+    "INFO Located environment: name=historique-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+    "INFO Located environment: name=historique-service, profiles=[dev], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state="
+  ],
+  "f3": [
+    {
+      "status": "200",
+      "url": "http://localhost:8082/operations/config",
+      "body": "{\n  \"service\": \"historique-service\",\n  \"port\": 8082,\n  \"profil\": \"dev\",\n  \"maxOperations\": 3,\n  \"message\": \"Profil dev : 3 operations au maximum\",\n  \"equipe\": \"Equipe Calculatrice - FSS (modification E.3)\"\n}",
+      "headers": "connection: keep-alive \n content-length: 182 \n content-type: application/json \n date: Tue,08 Dec 2026 13:31:44 GMT \n keep-alive: timeout=60",
+      "capture": "55-f3-1-config-dev.png"
+    },
+    {
+      "status": "201",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"id\": 1,\n  \"operateur\": \"somme\",\n  \"a\": 1,\n  \"b\": 1,\n  \"resultat\": 2\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:31:46 GMT \n keep-alive: timeout=60 \n location: http://localhost:8082/operations/1 \n transfer-encoding: chunked",
+      "capture": null
+    },
+    {
+      "status": "201",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"id\": 2,\n  \"operateur\": \"somme\",\n  \"a\": 1,\n  \"b\": 1,\n  \"resultat\": 2\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:31:48 GMT \n keep-alive: timeout=60 \n location: http://localhost:8082/operations/2 \n transfer-encoding: chunked",
+      "capture": null
+    },
+    {
+      "status": "201",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"id\": 3,\n  \"operateur\": \"somme\",\n  \"a\": 1,\n  \"b\": 1,\n  \"resultat\": 2\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:31:49 GMT \n keep-alive: timeout=60 \n location: http://localhost:8082/operations/3 \n transfer-encoding: chunked",
+      "capture": "56-f3-4-post.png"
+    },
+    {
+      "status": "409",
+      "url": "http://localhost:8082/operations",
+      "body": "{\n  \"erreur\": \"Historique plein : 3 operations au maximum\"\n}",
+      "headers": "connection: keep-alive \n content-type: application/json \n date: Tue,08 Dec 2026 13:31:51 GMT \n keep-alive: timeout=60 \n transfer-encoding: chunked",
+      "capture": "57-f3-5-post-409.png"
+    },
+    {
+      "url": "http://localhost:9999/historique-service/dev",
+      "status": "200",
+      "body": "{\"name\":\"historique-service\",\"profiles\":[\"dev\"],\"label\":null,\"version\":\"96cebf6b858b91fed1e000c38857e7c6d8a638e8\",\"state\":\"\",\"propertySources\":[{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/historique-service-dev.properties\",\"source\":{\"historique.max-operations\":\"3\",\"historique.message\":\"Profil dev : 3 operations au maximum\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/historique-service.properties\",\"source\":{\"historique.max-operations\":\"2\",\"historique.message\":\"Limite abaissee a 2 (modification E.3)\"}},{\"name\":\"file:///C:/Users/kash_talel/microservices/TP5/calculatrice-config-repo/application.properties\",\"source\":{\"eureka.instance.instance-id\":\"${spring.application.name}:${server.port}\",\"eureka.instance.prefer-ip-address\":\"true\",\"eureka.instance.lease-renewal-interval-in-seconds\":\"5\",\"eureka.instance.lease-expiration-duration-in-seconds\":\"10\",\"eureka.client.registry-fetch-interval-seconds\":\"5\",\"spring.cloud.loadbalancer.cache.ttl\":\"5s\",\"server.forward-headers-strategy\":\"framework\",\"calculatrice.equipe\":\"Equipe Calculatrice - FSS (modification E.3)\"}}]}",
+      "capture": "58-f3-6-config-server-historique-dev.png"
+    }
+  ],
+  "dashboard_final": "59-eureka-final.png",
+  "git_log": "96cebf6 Question E.3 : message modifie puis valide\ncbbd8b5 Limite d'historique-service abaissee a 2, nom d'equipe modifie\nfbbb049 Limite de calcul-service relevee a 2000\n1b63a62 Configuration initiale de la calculatrice",
+  "consoles": {
+    "eureka-service": [
+      "INFO Tomcat started on port 8761 (http) with context path '/'"
+    ],
+    "config-service": [
+      "INFO Tomcat started on port 9999 (http) with context path '/'",
+      "INFO DiscoveryClient_CONFIG-SERVICE/config-service:9999 - registration status: 204"
+    ],
+    "calcul-service 8081 (dev)": [
+      "INFO The following 1 profile is active: \"dev\"",
+      "INFO Located environment: name=calcul-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+      "INFO Located environment: name=calcul-service, profiles=[dev], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+      "INFO Tomcat started on port 8081 (http) with context path '/'"
+    ],
+    "calcul-service 8083 (prod)": [
+      "INFO The following 1 profile is active: \"prod\"",
+      "INFO Located environment: name=calcul-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+      "INFO Located environment: name=calcul-service, profiles=[prod], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+      "INFO Tomcat started on port 8083 (http) with context path '/'"
+    ],
+    "historique-service 8082 (dev)": [
+      "INFO The following 1 profile is active: \"dev\"",
+      "INFO Located environment: name=historique-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+      "INFO Located environment: name=historique-service, profiles=[dev], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=",
+      "INFO Tomcat started on port 8082 (http) with context path '/'"
+    ],
+    "gateway-service": [
+      "INFO Netty started on port 8888 (http)"
+    ]
+  }
+}

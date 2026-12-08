@@ -1,0 +1,32 @@
+===== eureka-service (8761)
+$ java -jar ... (eureka-service (8761))
+2026-12-08T14:26:03.822+01:00  Tomcat started on port 8761 (http) with context path '/'
+===== config-service (9999)
+$ java -jar ... (config-service (9999))
+2026-12-08T14:28:02.768+01:00  Tomcat started on port 9999 (http) with context path '/'
+2026-12-08T14:28:02.781+01:00  DiscoveryClient_CONFIG-SERVICE/config-service:9999 - registration status: 204
+===== calcul-service 8081 (dev)
+$ java -jar ... (calcul-service 8081 (dev))
+2026-12-08T14:30:35.921+01:00  The following 1 profile is active: "dev"
+2026-12-08T14:30:35.962+01:00  Located environment: name=calcul-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=
+2026-12-08T14:30:35.962+01:00  Located environment: name=calcul-service, profiles=[dev], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=
+2026-12-08T14:30:40.977+01:00  Tomcat started on port 8081 (http) with context path '/'
+2026-12-08T14:30:40.982+01:00  DiscoveryClient_CALCUL-SERVICE/calcul-service:8081 - registration status: 204
+===== calcul-service 8083 (prod)
+$ java -jar ... (calcul-service 8083 (prod))
+2026-12-08T14:30:51.739+01:00  The following 1 profile is active: "prod"
+2026-12-08T14:30:51.790+01:00  Located environment: name=calcul-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=
+2026-12-08T14:30:51.791+01:00  Located environment: name=calcul-service, profiles=[prod], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=
+2026-12-08T14:30:56.921+01:00  Tomcat started on port 8083 (http) with context path '/'
+2026-12-08T14:30:56.928+01:00  DiscoveryClient_CALCUL-SERVICE/calcul-service:8083 - registration status: 204
+===== historique-service 8082 (dev)
+$ java -jar ... (historique-service 8082 (dev))
+2026-12-08T14:31:29.376+01:00  The following 1 profile is active: "dev"
+2026-12-08T14:31:29.420+01:00  Located environment: name=historique-service, profiles=[default], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=
+2026-12-08T14:31:29.421+01:00  Located environment: name=historique-service, profiles=[dev], label=null, version=96cebf6b858b91fed1e000c38857e7c6d8a638e8, state=
+2026-12-08T14:31:34.687+01:00  Tomcat started on port 8082 (http) with context path '/'
+2026-12-08T14:31:34.716+01:00  DiscoveryClient_HISTORIQUE-SERVICE/historique-service:8082 - registration status: 204
+===== gateway-service (8888)
+$ java -jar ... (gateway-service (8888))
+2026-12-08T14:28:53.830+01:00  DiscoveryClient_GATEWAY-SERVICE/gateway-service:8888 - registration status: 204
+2026-12-08T14:28:54.114+01:00  Netty started on port 8888 (http)
